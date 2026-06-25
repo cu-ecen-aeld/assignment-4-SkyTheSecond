@@ -3,7 +3,7 @@
 # AESD-ASSIGNMENTS
 #
 ##############################################################
-AESD_ASSIGNMENTS_VERSION = 15b398d5542e48d63eb502b351f840ca0abc0069
+AESD_ASSIGNMENTS_VERSION = f420013a7df503c9b708c6c552bace2c2218f430
 AESD_ASSIGNMENTS_SITE = git@github.com:cu-ecen-aeld/assignments-3-and-later-SkyTheSecond.git
 AESD_ASSIGNMENTS_SITE_METHOD = git
 AESD_ASSIGNMENTS_GIT_SUBMODULES = YES
